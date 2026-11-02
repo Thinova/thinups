@@ -34,8 +34,10 @@ macOS 更新通道现提供 1.0.35，功能与 1.0.34 一致，用于测试升�
 启动时自动检查更新，左上角显示 Update；点击后下载并确认安装。请先将应用放到可写目录（例如 ~/Applications），不要从 ZIP 或磁盘镜像直接运行。
 本次更新只升级客户端，不自动烧录设备。测试版为 ad-hoc 签名，未做 Developer ID 公证。
 
-## 飞牛 FNOS 应用更新 1.0.34
+## 飞牛 FNOS 应用更新 1.0.35
 
-[下载 ThinUPS 1.0.34 FPK](https://gitee.com/thinova/thinups/raw/main/apps/fnos/1.0.34/ThinUPS.fpk)。兼容 Intel / ARM 飞牛，整包约 37 KB。
+[下载 ThinUPS 1.0.35 FPK](https://gitee.com/thinova/thinups/raw/main/apps/fnos/1.0.35/ThinUPS.fpk)。兼容 Intel / ARM 飞牛，整包约 37 KB。
 首次通过应用中心安装；1.0.33 及以上支持启动检查、Update 提示、签名整包下载和管理员一键升级。请从飞牛管理员登录后的应用入口操作；直连 8787 不能执行系统安装。
 本通道更新仅升级飞牛应用，不烧录 UPS 固件。
+
+飞牛 1.0.33/1.0.34 的初版更新器存在 CLI 未实际升级的问题，建议通过应用中心手动安装 1.0.35 完成首次修复。1.0.35 改用本机应用中心原位升级接口并保留安装后版本核验。
