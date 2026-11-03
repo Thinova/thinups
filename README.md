@@ -10,13 +10,15 @@ ThinUPS 产品更新分发仓库。
 
 本仓库提供固件、Windows / macOS 客户端与签名更新元数据。
 
-## Windows 原生 Monitor 2.0.1
+## Windows 原生 Monitor 2.0.2
 
-[下载 ThinUPS Monitor 2.0.1（Windows x64）](https://gitee.com/thinova/thinups/raw/main/apps/windows/2.0.1/ThinUPS_Monitor-windows-x64.zip)
+[下载 ThinUPS Monitor 2.0.2（Windows x64）](https://gitee.com/thinova/thinups/raw/main/apps/windows/2.0.2/ThinUPS_Monitor-windows-x64.zip)
 
 Windows 10 / 11 x64，Win32 原生界面，完整 ZIP 约 520 KiB。解压到独立、用户可写目录，运行 `ThinUPS_Monitor.exe`。支持实时监控、日志及完整包客户端更新，界面参照 macOS 原生版。
 
-Windows 更新清单现提供 2.0.1，使用原有 Ed25519 发布密钥签名。保留 2.0.0，在“更新与关于”检查更新，下载后确认安装并重启，即可测试线上整包自升级。安装目录须独立且可写，安装时保留旧版。本次仅升级客户端，不自动烧录设备。隔离 HTTPS 通道的 2.0.0 → 2.0.1 整包替换、窗口启动确认及失败恢复已验证。
+Windows 更新清单现提供 2.0.2，使用原有 Ed25519 发布密钥签名。2.0.2 起点击“下载并更新”并确认，完整包下载及校验完成后自动安装并重启，不再二次确认。旧版 2.0.0 / 2.0.1 升至 2.0.2 时仍需使用旧版的安装确认，之后的升级采用自动安装流程。
+
+安装目录须独立且可写，安装时保留旧版，启动失败时恢复。本次仅升级客户端，不自动烧录设备。隔离 HTTPS 通道已验证下载完成自动安装、实际目录替换、新窗口启动确认和旧版保留。
 
 当前为开发验收包，未做 Authenticode 签名。T36 实机遥测读取已验证；USB IAP 在写入命令超时，电池参数写入也尚未通过实机验收。设备固件升级功能请等待后续验证。
 
