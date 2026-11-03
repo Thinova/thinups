@@ -10,13 +10,13 @@ ThinUPS 产品更新分发仓库。
 
 本仓库提供固件、Windows / macOS 客户端与签名更新元数据。
 
-## Windows 原生 Monitor 2.0.2
+## Windows 原生 Monitor 2.0.3
 
-[下载 ThinUPS Monitor 2.0.2（Windows x64）](https://gitee.com/thinova/thinups/raw/main/apps/windows/2.0.2/ThinUPS_Monitor-windows-x64.zip)
+[下载 ThinUPS Monitor 2.0.3（Windows x64）](https://gitee.com/thinova/thinups/raw/main/apps/windows/2.0.3/ThinUPS_Monitor-windows-x64.zip)
 
 Windows 10 / 11 x64，Win32 原生界面，完整 ZIP 约 520 KiB。解压到独立、用户可写目录，运行 `ThinUPS_Monitor.exe`。支持实时监控、日志及完整包客户端更新，界面参照 macOS 原生版。
 
-Windows 更新清单现提供 2.0.2，使用原有 Ed25519 发布密钥签名。2.0.2 起点击“下载并更新”并确认，完整包下载及校验完成后自动安装并重启，不再二次确认。旧版 2.0.0 / 2.0.1 升至 2.0.2 时仍需使用旧版的安装确认，之后的升级采用自动安装流程。
+Windows 更新清单现提供 2.0.3，使用原有 Ed25519 发布密钥签名。2.0.3 修复发现新版后左上角 Update 标记未即时刷新及文字空间不足的问题，并改善该按钮的无障碍名称。2.0.2 起点击“下载并更新”并确认，完整包下载及校验完成后自动安装并重启，不再二次确认。旧版 2.0.0 / 2.0.1 升级时仍需使用旧版的安装确认，之后的升级采用自动安装流程。
 
 安装目录须独立且可写，安装时保留旧版，启动失败时恢复。本次仅升级客户端，不自动烧录设备。隔离 HTTPS 通道已验证下载完成自动安装、实际目录替换、新窗口启动确认和旧版保留。
 
