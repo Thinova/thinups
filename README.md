@@ -8,7 +8,19 @@ ThinUPS 产品更新分发仓库。
 当前固件 1.0.25 使用正常自动温控，不包含风扇循环测试。
 下载固件不会自动烧写。请确认设备型号、硬件版本，并在升级过程中保持供电和 USB 连接。
 
-本仓库提供固件、macOS 客户端与签名更新元数据。
+本仓库提供固件、Windows / macOS 客户端与签名更新元数据。
+
+## Windows 原生 Monitor 2.0.1
+
+[下载 ThinUPS Monitor 2.0.1（Windows x64）](https://gitee.com/thinova/thinups/raw/main/apps/windows/2.0.1/ThinUPS_Monitor-windows-x64.zip)
+
+Windows 10 / 11 x64，Win32 原生界面，完整 ZIP 约 520 KiB。解压到独立、用户可写目录，运行 `ThinUPS_Monitor.exe`。支持实时监控、日志及完整包客户端更新，界面参照 macOS 原生版。
+
+本次先提供手动下载安装包；Windows 更新条目尚未加入签名清单，旧版暂时不会提示此版本。待原有发布私钥完成签名后再启用线上自升级。隔离 HTTPS 通道的 2.0.0 → 2.0.1 整包替换、窗口启动确认及失败恢复已验证。
+
+当前为开发验收包，未做 Authenticode 签名。T36 实机遥测读取已验证；USB IAP 在写入命令超时，电池参数写入也尚未通过实机验收。设备固件升级功能请等待后续验证。
+
+SHA-256 见同目录 `SHA256SUMS.txt`；校验值用于检查下载完整性，正式自动更新仍依赖 Ed25519 签名清单。
 
 ## macOS 客户端
 
