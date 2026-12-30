@@ -59,11 +59,13 @@ ZIP 文件 SHA-256 为 `64dcc338aa97c421df80de19e791b4c87bc6ecfd4f04d232f7647f15
 
 Windows 程序尚未进行 Authenticode 签名。T36 实机遥测读取已验证。USB IAP 曾在写入命令时超时，固件升级和电池参数写入尚未通过实机验收。
 
-## 飞牛 fnOS 应用 1.0.50
+## 飞牛 fnOS 应用 1.0.51
 
-**下载 ThinUPS.fpk** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/fnos/1.0.50/ThinUPS.fpk) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/fnos/1.0.50/ThinUPS.fpk)
+**下载 ThinUPS.fpk** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/fnos/1.0.51/ThinUPS.fpk) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/fnos/1.0.51/ThinUPS.fpk)
 
-适用于 fnOS 0.8.20 及以上，通用包大小为 85,642 字节。更新飞牛应用会短暂中断监控，保留应用数据和 UPS 固件。
+适用于 fnOS 0.8.20 及以上，通用包大小为 86,223 字节。更新飞牛应用会短暂中断监控，保留应用数据和 UPS 固件。
+
+**1.0.51 修复了固件升级时的 USB 接口占用问题。** 在线升级和本地 HEX 烧录都会在擦写前重试申请 Bootloader 接口，最多 10 次。若提示“未开始烧录”，请关闭其他升级工具，再次确认升级。已在飞牛上实测 T36 从 1.0.29 在线升级到 1.0.30。
 
 **旧版升级报错 10900 时**，请下载上方 FPK，以管理员身份打开「应用中心 → 手动安装」，选择文件并核对提示，无需先卸载。首次安装和原版 1.0.33、1.0.34 也请使用此方式。
 
@@ -73,4 +75,4 @@ Windows 程序尚未进行 Authenticode 签名。T36 实机遥测读取已验证
 
 实时监控可查看输入、电池、USB 5 V、DC 12 V 的读数和功率趋势。设备固件需在「固件升级」中单独确认。T36 显示「USB 直读」时可自动进入 Bootloader。显示「NUT」或自动切换失败时，请按提示长按按键至屏幕显示 BOOT。烧录期间保持外部供电和 USB 连接，NAS 请独立供电。
 
-FPK SHA-256 为 `0f80324960ae2de558339944d614916316f1925144f2f1b7a20b923b6cd59d22`。
+FPK SHA-256 为 `2c4e9a245a46a870dc5a08852b983711fac206200d6c83ffeffcd450bca938e0`。

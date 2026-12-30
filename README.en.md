@@ -36,11 +36,13 @@ Extract the ZIP to a writable location such as `~/Applications`. Existing users 
 
 ZIP SHA-256 `64dcc338aa97c421df80de19e791b4c87bc6ecfd4f04d232f7647f15134b0b68`
 
-## ThinUPS for fnOS 1.0.50
+## ThinUPS for fnOS 1.0.51
 
-**Download ThinUPS.fpk** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/fnos/1.0.50/ThinUPS.fpk) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/fnos/1.0.50/ThinUPS.fpk)
+**Download ThinUPS.fpk** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/fnos/1.0.51/ThinUPS.fpk) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/fnos/1.0.51/ThinUPS.fpk)
 
-The universal package requires fnOS 0.8.20 or later and is 85,642 bytes. Updating the app briefly interrupts monitoring and preserves application data and UPS firmware.
+The universal package requires fnOS 0.8.20 or later and is 86,223 bytes. Updating the app briefly interrupts monitoring and preserves application data and UPS firmware.
+
+**Version 1.0.51 fixes a USB interface conflict during firmware updates.** Both online updates and local HEX installs retry a busy bootloader interface up to 10 times before erasing flash. If flashing has not started, close other update tools and confirm again. We verified the online update from 1.0.29 to 1.0.30 on a T36 connected to fnOS.
 
 **If an older version reports error 10900**, download the FPK above, sign in as an administrator and use App Center’s manual installation option. Keep the existing app installed. Use the same option for a first installation or an upgrade from the original 1.0.33 or 1.0.34.
 
@@ -50,4 +52,4 @@ The universal package requires fnOS 0.8.20 or later and is 85,642 bytes. Updatin
 
 The dashboard shows input, battery, 5 V USB and 12 V DC readings and power trends. Firmware updates require separate confirmation. With a direct dual-HID connection, the T36 can enter the bootloader automatically. In NUT mode or if switching fails, follow the prompt to hold the device button until BOOT appears. Keep external power and USB connected and power the NAS independently.
 
-FPK SHA-256 `0f80324960ae2de558339944d614916316f1925144f2f1b7a20b923b6cd59d22`
+FPK SHA-256 `2c4e9a245a46a870dc5a08852b983711fac206200d6c83ffeffcd450bca938e0`
