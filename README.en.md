@@ -14,6 +14,18 @@ Devices already reporting 1.0.29 will not receive a same-version prompt. To inst
 
 HEX SHA-256 `50c3c64a61d8e40dddd76526ede779d64776dea4c067fd7487f522e506e7e015`
 
+## Windows Monitor 2.0.10
+
+Windows 10 and 11 x64 · [Gitee ZIP](https://gitee.com/thinova/thinups/raw/main/apps/windows/2.0.10/ThinUPS_Monitor-windows-x64.zip) · [GitHub ZIP](https://raw.githubusercontent.com/Thinova/thinups/main/apps/windows/2.0.10/ThinUPS_Monitor-windows-x64.zip)
+
+**If you enabled power protection in an older version, uninstall the service from its power protection page before upgrading.** Replacing the app leaves the installed `ThinUPSMonitor` service running. Windows power settings now determine the low-battery action. Monitor still displays battery alerts.
+
+The battery editor matches macOS and adds live validation, undo and a summary before writing. For two cells in series, enter the capacity of one cell and the sum of both internal resistances.
+
+Extract the ZIP to a dedicated writable folder and run `ThinUPS_Monitor.exe`. The update manifest is signed with Ed25519. The executable has no Authenticode signature.
+
+SHA-256 `3e05b0f1a276b0f5000cf00455f01c34457f7ee3987863e97bf291117be320be`
+
 ## macOS Monitor 2.0.19
 
 **Download the universal ZIP for macOS 13 or later** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/macos/2.0.19/ThinUPS_Monitor-macOS-universal2.zip) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/macos/2.0.19/ThinUPS_Monitor-macOS-universal2.zip)

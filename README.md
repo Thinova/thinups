@@ -27,13 +27,20 @@ HEX 文件 SHA-256 为 `50c3c64a61d8e40dddd76526ede779d64776dea4c067fd7487f522e5
 
 ZIP 文件 SHA-256 为 `64dcc338aa97c421df80de19e791b4c87bc6ecfd4f04d232f7647f15134b0b68`。
 
-## Windows 原生 Monitor 2.0.9
+## Windows 原生 Monitor 2.0.10
 
-**下载 Windows 10 / 11 x64 版**（ZIP，约 1.01 MiB） · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/windows/2.0.9/ThinUPS_Monitor-windows-x64.zip) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/windows/2.0.9/ThinUPS_Monitor-windows-x64.zip)
+**下载 Windows 10 / 11 x64 版**（ZIP，约 572 KiB） · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/windows/2.0.10/ThinUPS_Monitor-windows-x64.zip) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/windows/2.0.10/ThinUPS_Monitor-windows-x64.zip)
 
 首次使用时，将 ZIP 完整解压到独立、可写的文件夹，运行 `ThinUPS_Monitor.exe`。已有用户可在「更新与关于」中检查更新。
 
-### 2.0.9 实时监控
+### 2.0.10 升级说明
+
+**已启用旧版断电保护的用户，请先在旧版「断电保护」页面点击「卸载服务」，再更新客户端。** 替换客户端不会卸载已安装的 `ThinUPSMonitor` 服务。未启用过该服务可直接更新。
+
+- 低电量动作由 Windows 电源设置决定。Monitor 保留电量监控和告警，不再安装独立关机服务，也不会修改系统电源设置。
+- 电池参数页与 macOS 版统一，支持分段选择标称电压、实时校验、撤销修改和写入前核对。两节串联时，容量按单节填写，内阻填写两节之和。
+
+### 实时监控
 
 - 环形电量表旁显示供电状态、预计续航、输出负载和主板温度。
 - 四张卡片分别显示直流输入、电池、USB 5 V 和 DC 12 V 的功率、电压与电流。两路输出采用对应的插口图标。
@@ -46,7 +53,7 @@ ZIP 文件 SHA-256 为 `64dcc338aa97c421df80de19e791b4c87bc6ecfd4f04d232f7647f15
 手动下载可核对 ZIP 的 SHA-256 校验值（两个镜像相同）：
 
 ```text
-640bce8f91d47cd738e42d8a8cb76d8d0266c6253f32f4f96d1a88ea30a7c04f
+3e05b0f1a276b0f5000cf00455f01c34457f7ee3987863e97bf291117be320be
 ```
 
 Windows 程序尚未进行 Authenticode 签名。T36 实机遥测读取已验证。USB IAP 曾在写入命令时超时，固件升级和电池参数写入尚未通过实机验收。
