@@ -1,14 +1,31 @@
 # ThinUPS
 
-ThinUPS 产品更新分发仓库。
+本仓库提供 T36 固件、Monitor 客户端和飞牛应用。Gitee 与 GitHub 使用相同的 [稳定通道清单](updates/stable.json)。客户端会验证清单的 Ed25519 签名以及下载文件的大小和 SHA-256。
 
-- `firmware/`：T36 HW 1.0 正式 APP 固件，通过 USB IAP 升级。
-- `updates/stable.json`：Ed25519 签名的更新清单，由 ThinUPS 客户端验证。
+## T36 固件 1.0.29
 
-当前固件 1.0.25 使用正常自动温控，不包含风扇循环测试。
-下载固件不会自动烧写。请确认设备型号、硬件版本，并在升级过程中保持供电和 USB 连接。
+**下载 APP HEX** · [Gitee](https://gitee.com/thinova/thinups/raw/main/firmware/ThinUPS_T36_APP_1.0.29.hex) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/firmware/ThinUPS_T36_APP_1.0.29.hex)
 
-本仓库提供固件、Windows / macOS 客户端与签名更新元数据。
+适用于 T36 硬件 1.0。此文件只更新 APP，保留设备上的 Bootloader。
+
+- 改进 Windows 电量识别，两个 USB 通信口可分别适配所连接的主机。macOS 使用独立的 UPS 和厂商 HID 接口。
+- 待机页恢复连续渐变电量环，保留输出功率和猫咪动画，去掉猫头上方的装饰。
+- 建议先更新 Monitor，再打开「固件升级」检查更新并确认。升级期间保持外部供电和 USB 连接，所接设备应独立供电。双主机使用时，只从一端发起升级，另一端会暂时失去连接。
+- 已装 1.0.29 的设备不会收到同版本更新提示。如需换用本次构建，请核对型号和硬件版本，下载上方 HEX 后在「固件升级」中选择本地文件。
+
+HEX 文件 SHA-256 为 `50c3c64a61d8e40dddd76526ede779d64776dea4c067fd7487f522e506e7e015`。
+
+## macOS 原生 Monitor 2.0.19
+
+**下载 macOS 13 及以上通用版**（Intel / Apple Silicon，ZIP，约 1.17 MiB） · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/macos/2.0.19/ThinUPS_Monitor-macOS-universal2.zip) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/macos/2.0.19/ThinUPS_Monitor-macOS-universal2.zip)
+
+- 实时监控页按窗口宽度调整字号。USB 5 V 与 DC 12 V 使用对应的接口图标。功率趋势可查看最近 1 分钟或 5 分钟的输入功率与两路总输出。
+- 电池参数单独成页，支持输入校验和撤销。两节电池串联时，容量按单节填写，内阻相加。每节 2600 mAh、25 mΩ 时，填写 2600 mAh 和 50 mΩ。
+- 按 ⌘1 至 ⌘4 切换页面，按 ⌘L 展开或收起日志。支持双 HID 设备、在线升级和本地 HEX 升级。
+
+首次安装请解压 ZIP，将应用移到可写目录（如 `~/Applications`）后运行。已有用户可在「更新与关于」中检查更新，下载后确认安装并重启。更新 Monitor 不会自动烧录设备。应用为 ad-hoc 签名，未经 Apple Developer ID 签名和公证。
+
+ZIP 文件 SHA-256 为 `64dcc338aa97c421df80de19e791b4c87bc6ecfd4f04d232f7647f15134b0b68`。
 
 ## Windows 原生 Monitor 2.0.9
 
@@ -33,30 +50,6 @@ ThinUPS 产品更新分发仓库。
 ```
 
 Windows 程序尚未进行 Authenticode 签名。T36 实机遥测读取已验证。USB IAP 曾在写入命令时超时，固件升级和电池参数写入尚未通过实机验收。
-
-## macOS 客户端
-
-[下载 ThinUPS 1.0.33（Intel / Apple Silicon，Gitee 大文件需登录）](https://gitee.com/thinova/thinups/raw/main/apps/macos/1.0.33/ThinUPS_Monitor-macOS-universal2.zip)
-
-首次解压并将应用放到可写的应用目录（例如 ~/Applications），之后在“固件升级 → 检查在线更新”选择客户端更新，确认安装并重启。
-客户端会验证签名清单、文件 SHA-256 和应用标识；安装时保留旧版。当前包为 ad-hoc 签名，未做 Developer ID 公证。
-
-## 客户端升级测试 1.0.35
-
-macOS 更新通道现提供 1.0.35，功能与 1.0.34 一致，用于测试升级流程。
-使用 1.0.34 时，启动后约 5 秒检查到新版，左上角图标显示 Update；也可点击图标手动检查。
-点击 Update 下载，确认安装并重启后检查标题版本为 1.0.35，Update 标记应消失。
-使用 1.0.33 时，请通过“固件升级 → 检查在线更新”选择 monitor darwin 1.0.35。
-本次只更新客户端，不烧录 UPS 固件。
-
-## 当前 macOS 原生版 2.0.1
-
-[下载 ThinUPS 原生版 2.0.1](https://gitee.com/thinova/thinups/raw/main/apps/macos/2.0.1/ThinUPS_Monitor-macOS-universal2.zip)
-
-约 0.7 MB，macOS 13+，Intel / Apple Silicon 双架构。使用 SwiftUI / IOKit，支持实时监控、参数设置、固件升级及客户端自更新。
-更新采用完整 ZIP 下载，无需分块；匿名下载及 SHA-256 已验证。客户端校验 Ed25519 签名清单与完整包哈希，安装时保留旧版，启动失败自动恢复。
-启动时自动检查更新，左上角显示 Update；点击后下载并确认安装。请先将应用放到可写目录（例如 ~/Applications），不要从 ZIP 或磁盘镜像直接运行。
-本次更新只升级客户端，不自动烧录设备。测试版为 ad-hoc 签名，未做 Developer ID 公证。
 
 ## 飞牛 FNOS 应用更新 1.0.36
 
