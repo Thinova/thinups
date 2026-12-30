@@ -24,16 +24,18 @@ Extract the ZIP to a writable location such as `~/Applications`. Existing users 
 
 ZIP SHA-256 `64dcc338aa97c421df80de19e791b4c87bc6ecfd4f04d232f7647f15134b0b68`
 
-## ThinUPS for fnOS 1.0.49
+## ThinUPS for fnOS 1.0.50
 
-**Download ThinUPS.fpk** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/fnos/1.0.49/ThinUPS.fpk) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/fnos/1.0.49/ThinUPS.fpk)
+**Download ThinUPS.fpk** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/fnos/1.0.50/ThinUPS.fpk) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/fnos/1.0.50/ThinUPS.fpk)
 
-The universal package requires fnOS 0.8.20 or later and is 84,112 bytes. Updating the app leaves UPS firmware unchanged.
+The universal package requires fnOS 0.8.20 or later and is 85,642 bytes. Updating the app briefly interrupts monitoring and preserves application data and UPS firmware.
 
-- For a new installation or an upgrade from the original 1.0.33 or 1.0.34, sign in as an administrator and upload the FPK through App Center’s manual installation option.
-- On 1.0.35 or later, open ThinUPS from the fnOS desktop as an administrator, check for app updates, and confirm version 1.0.49. If the update fails, install the FPK manually. Direct access on port 8787 is read-only.
-- The dashboard shows input, battery, 5 V USB and 12 V DC readings. Compare input power with total output over the last minute or five minutes.
+**If an older version reports error 10900**, download the FPK above, sign in as an administrator and use App Center’s manual installation option. Keep the existing app installed. Use the same option for a first installation or an upgrade from the original 1.0.33 or 1.0.34.
 
-Firmware updates require separate confirmation. With a direct dual-HID connection, the T36 can enter the bootloader automatically for both online updates and local HEX files. In NUT mode or if switching fails, follow the prompt to hold the device button until BOOT appears. Keep external power and USB connected and power the NAS independently. This release improves USB write timing, skips offline NUT entries and refreshes the firmware version after reconnection.
+- Open ThinUPS from the fnOS desktop as an administrator. Under Updates & About, check for updates and select Download and Upgrade. Direct access on port 8787 is read-only.
+- Starting with 1.0.50, ThinUPS displays the confirmation required by fnOS before installing an update. ThinUPS verifies the release manifest signature and file hash. This package has no fnOS platform signature and runs as root. Check the source, version and installation volume before approving.
+- The updater waits for App Center to start the service to avoid duplicate launches. It retries the startup update check if installation was still in progress.
 
-FPK SHA-256 `d59ece41bea5fc5175c2632426d8fc6ffb11da6674960d609fa81a53a581ef59`
+The dashboard shows input, battery, 5 V USB and 12 V DC readings and power trends. Firmware updates require separate confirmation. With a direct dual-HID connection, the T36 can enter the bootloader automatically. In NUT mode or if switching fails, follow the prompt to hold the device button until BOOT appears. Keep external power and USB connected and power the NAS independently.
+
+FPK SHA-256 `0f80324960ae2de558339944d614916316f1925144f2f1b7a20b923b6cd59d22`

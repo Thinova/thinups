@@ -51,16 +51,18 @@ ZIP 文件 SHA-256 为 `64dcc338aa97c421df80de19e791b4c87bc6ecfd4f04d232f7647f15
 
 Windows 程序尚未进行 Authenticode 签名。T36 实机遥测读取已验证。USB IAP 曾在写入命令时超时，固件升级和电池参数写入尚未通过实机验收。
 
-## 飞牛 fnOS 应用 1.0.49
+## 飞牛 fnOS 应用 1.0.50
 
-**下载 ThinUPS.fpk** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/fnos/1.0.49/ThinUPS.fpk) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/fnos/1.0.49/ThinUPS.fpk)
+**下载 ThinUPS.fpk** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/fnos/1.0.50/ThinUPS.fpk) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/fnos/1.0.50/ThinUPS.fpk)
 
-适用于 fnOS 0.8.20 及以上，通用包大小为 84,112 字节。更新飞牛应用不会自动烧录 UPS。
+适用于 fnOS 0.8.20 及以上，通用包大小为 85,642 字节。更新飞牛应用会短暂中断监控，保留应用数据和 UPS 固件。
 
-- 首次安装或使用原版 1.0.33、1.0.34 时，请以管理员身份进入「应用中心 → 手动安装」，上传 FPK。
-- 从 1.0.35 及以上版本升级时，请从飞牛桌面以管理员身份打开 ThinUPS，在应用更新区域点击「检查更新」，确认目标为 1.0.49 后选择「下载并升级」。如果应用中心未完成升级，可用上方 FPK 手动更新。直接访问 8787 端口只能查看状态。
-- 新版在「实时监控」中分别显示输入、电池、USB 5 V 和 DC 12 V 的读数，可对比最近 1 分钟或 5 分钟的输入和总输出功率。
+**旧版升级报错 10900 时**，请下载上方 FPK，以管理员身份打开「应用中心 → 手动安装」，选择文件并核对提示，无需先卸载。首次安装和原版 1.0.33、1.0.34 也请使用此方式。
 
-设备固件需在「固件升级」中单独确认。T36 显示「USB 直读」时，在线升级和本地 HEX 烧录均可自动进入 Bootloader。显示「NUT」或自动切换失败时，请按页面提示长按按键至屏幕显示 BOOT。烧录期间保持外部供电和 USB 连接，NAS 请独立供电。新版改进了 USB 写入时序，修复了重连后误选离线设备和版本显示滞后的问题。
+- 从飞牛桌面以管理员身份打开 ThinUPS，在「更新与关于」点击「检查更新 → 下载并升级」。直接访问 8787 端口只能查看状态。
+- 从 1.0.50 起，应用会在安装前显示飞牛要求的安全确认。ThinUPS 会验证发布清单签名和文件哈希。本包没有飞牛平台签名，应用以 root 权限运行，请核对来源、版本和安装卷后再选择「同意并升级」。
+- 新版优先等待应用中心启动服务，避免重复启动。升级结束后会补做启动时错过的更新检查。
 
-FPK SHA-256 为 `d59ece41bea5fc5175c2632426d8fc6ffb11da6674960d609fa81a53a581ef59`。
+实时监控可查看输入、电池、USB 5 V、DC 12 V 的读数和功率趋势。设备固件需在「固件升级」中单独确认。T36 显示「USB 直读」时可自动进入 Bootloader。显示「NUT」或自动切换失败时，请按提示长按按键至屏幕显示 BOOT。烧录期间保持外部供电和 USB 连接，NAS 请独立供电。
+
+FPK SHA-256 为 `0f80324960ae2de558339944d614916316f1925144f2f1b7a20b923b6cd59d22`。
