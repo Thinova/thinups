@@ -2,18 +2,19 @@
 
 本仓库提供 T36 固件、Monitor 客户端和飞牛应用。Gitee 与 GitHub 使用相同的 [稳定通道清单](updates/stable.json)。客户端会验证清单的 Ed25519 签名以及下载文件的大小和 SHA-256。
 
-## T36 固件 1.0.29
+公开下载目录只保留各平台最新稳定版。更新前请重新检查版本，避免使用缓存的旧下载链接。
 
-**下载 APP HEX** · [Gitee](https://gitee.com/thinova/thinups/raw/main/firmware/ThinUPS_T36_APP_1.0.29.hex) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/firmware/ThinUPS_T36_APP_1.0.29.hex)
+## T36 固件 1.0.30
+
+**下载 APP HEX** · [Gitee](https://gitee.com/thinova/thinups/raw/main/firmware/ThinUPS_T36_APP_1.0.30.hex) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/firmware/ThinUPS_T36_APP_1.0.30.hex)
 
 适用于 T36 硬件 1.0。此文件只更新 APP，保留设备上的 Bootloader。
 
-- 改进 Windows 电量识别，两个 USB 通信口可分别适配所连接的主机。macOS 使用独立的 UPS 和厂商 HID 接口。
-- 待机页恢复连续渐变电量环，保留输出功率和猫咪动画，去掉猫头上方的装饰。
-- 建议先更新 Monitor，再打开「固件升级」检查更新并确认。升级期间保持外部供电和 USB 连接，所接设备应独立供电。双主机使用时，只从一端发起升级，另一端会暂时失去连接。
-- 已装 1.0.29 的设备不会收到同版本更新提示。如需换用本次构建，请核对型号和硬件版本，下载上方 HEX 后在「固件升级」中选择本地文件。
+- 充电时，待机页的橘猫会坐着眯眼微笑、摇尾巴，随后舔爪、打盹。移除了小鱼和抱鱼动作。
+- 充满后橘猫会挥爪。电池供电时，跑步速度仍随输出功率变化。
+- 使用 1.0.29 的设备可直接升级。建议先更新 Monitor，再打开「固件升级」检查更新并确认。升级期间请保持外部供电和 USB 连接，所接设备应独立供电。双主机使用时，请只从一端发起升级。
 
-HEX 文件 SHA-256 为 `50c3c64a61d8e40dddd76526ede779d64776dea4c067fd7487f522e506e7e015`。
+HEX 文件 SHA-256 为 `c1cf27d16be3196533e7f35f70c775293953f4da924a6efc96d3cce6ab0f74a8`。
 
 ## macOS 原生 Monitor 2.0.19
 

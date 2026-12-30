@@ -2,17 +2,17 @@
 
 This repository distributes ThinUPS firmware and applications. The Gitee and GitHub mirrors share an [Ed25519-signed update manifest](updates/stable.json). See the [Chinese release notes](README.md) for all platforms.
 
-## T36 firmware 1.0.29
+The download folders contain only the latest stable release for each platform. Check for updates again before downloading to refresh any cached links.
 
-**Download the APP HEX for T36 hardware 1.0** · [Gitee](https://gitee.com/thinova/thinups/raw/main/firmware/ThinUPS_T36_APP_1.0.29.hex) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/firmware/ThinUPS_T36_APP_1.0.29.hex)
+## T36 firmware 1.0.30
 
-This release improves Windows battery reporting and dual-host USB support. The standby display shows a continuous battery gauge, output power and a simplified cat animation.
+**Download the APP HEX for T36 hardware 1.0** · [Gitee](https://gitee.com/thinova/thinups/raw/main/firmware/ThinUPS_T36_APP_1.0.30.hex) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/firmware/ThinUPS_T36_APP_1.0.30.hex)
 
-Update Monitor first, then use its firmware page to check for updates. Keep external power and USB connected and power attached equipment independently. Start the update from one host only. Both USB connections will briefly drop. The Bootloader stays in place.
+While charging, the tabby now sits, smiles and swishes its tail, then grooms a paw and naps. The fish and the holding gesture are gone. The cat still waves at full charge and runs faster as output power increases on battery.
 
-Devices already reporting 1.0.29 will not receive a same-version prompt. To install this build on such a device, check the model and hardware version and select the downloaded HEX manually.
+Devices on 1.0.29 can upgrade directly. Update Monitor first, then check for updates on the firmware page. Keep external power and USB connected and power attached equipment independently. Start the update from one host only. Both USB connections will briefly drop. The Bootloader stays in place.
 
-HEX SHA-256 `50c3c64a61d8e40dddd76526ede779d64776dea4c067fd7487f522e506e7e015`
+HEX SHA-256 `c1cf27d16be3196533e7f35f70c775293953f4da924a6efc96d3cce6ab0f74a8`
 
 ## Windows Monitor 2.0.10
 
