@@ -10,19 +10,29 @@ ThinUPS 产品更新分发仓库。
 
 本仓库提供固件、Windows / macOS 客户端与签名更新元数据。
 
-## Windows 原生 Monitor 2.0.3
+## Windows 原生 Monitor 2.0.9
 
-[下载 ThinUPS Monitor 2.0.3（Windows x64）](https://gitee.com/thinova/thinups/raw/main/apps/windows/2.0.3/ThinUPS_Monitor-windows-x64.zip)
+**下载 Windows 10 / 11 x64 版**（ZIP，约 1.01 MiB） · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/windows/2.0.9/ThinUPS_Monitor-windows-x64.zip) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/windows/2.0.9/ThinUPS_Monitor-windows-x64.zip)
 
-Windows 10 / 11 x64，Win32 原生界面，完整 ZIP 约 520 KiB。解压到独立、用户可写目录，运行 `ThinUPS_Monitor.exe`。支持实时监控、日志及完整包客户端更新，界面参照 macOS 原生版。
+首次使用时，将 ZIP 完整解压到独立、可写的文件夹，运行 `ThinUPS_Monitor.exe`。已有用户可在「更新与关于」中检查更新。
 
-Windows 更新清单现提供 2.0.3，使用原有 Ed25519 发布密钥签名。2.0.3 修复发现新版后左上角 Update 标记未即时刷新及文字空间不足的问题，并改善该按钮的无障碍名称。2.0.2 起点击“下载并更新”并确认，完整包下载及校验完成后自动安装并重启，不再二次确认。旧版 2.0.0 / 2.0.1 升级时仍需使用旧版的安装确认，之后的升级采用自动安装流程。
+### 2.0.9 实时监控
 
-安装目录须独立且可写，安装时保留旧版，启动失败时恢复。本次仅升级客户端，不自动烧录设备。隔离 HTTPS 通道已验证下载完成自动安装、实际目录替换、新窗口启动确认和旧版保留。
+- 环形电量表旁显示供电状态、预计续航、输出负载和主板温度。
+- 四张卡片分别显示直流输入、电池、USB 5 V 和 DC 12 V 的功率、电压与电流。两路输出采用对应的插口图标。
+- 功率曲线对比输入和总输出，可切换最近 1 分钟或 5 分钟。将鼠标悬停在曲线上可查看采样时间和功率。
 
-当前为开发验收包，未做 Authenticode 签名。T36 实机遥测读取已验证；USB IAP 在写入命令超时，电池参数写入也尚未通过实机验收。设备固件升级功能请等待后续验证。
+### 更新与校验
 
-SHA-256 见同目录 `SHA256SUMS.txt`；校验值用于检查下载完整性，正式自动更新仍依赖 Ed25519 签名清单。
+客户端通过 Ed25519 签名清单验证更新。自 2.0.2 起，确认「下载并更新」后，客户端会在校验完成后自动安装并重启。2.0.0 和 2.0.1 还需确认安装。安装时保留旧版，启动失败时恢复。更新客户端不会自动烧录设备。
+
+手动下载可核对 ZIP 的 SHA-256 校验值（两个镜像相同）：
+
+```text
+640bce8f91d47cd738e42d8a8cb76d8d0266c6253f32f4f96d1a88ea30a7c04f
+```
+
+Windows 程序尚未进行 Authenticode 签名。T36 实机遥测读取已验证。USB IAP 曾在写入命令时超时，固件升级和电池参数写入尚未通过实机验收。
 
 ## macOS 客户端
 
