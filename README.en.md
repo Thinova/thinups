@@ -40,6 +40,21 @@ Extract the ZIP to a writable location such as `~/Applications`. Existing users 
 
 ZIP SHA-256 `64dcc338aa97c421df80de19e791b4c87bc6ecfd4f04d232f7647f15134b0b68`
 
+## ThinUPS for iStoreOS 1.3.2-r1
+
+Choose the APK matching your router on iStoreOS 25.12. The x86_64 build was tested on an iStoreOS 25.12.6 router. The aarch64 build passed a container upgrade test.
+
+- **x86_64** · [Gitee APK](https://gitee.com/thinova/thinups/raw/main/apps/istoreos/1.3.2/luci-app-thinups-1.3.2-r1-x86_64.apk) · [GitHub APK](https://raw.githubusercontent.com/Thinova/thinups/main/apps/istoreos/1.3.2/luci-app-thinups-1.3.2-r1-x86_64.apk) · 2.56 MiB
+  - SHA-256 `bea06cfa41df7055e6d6da20da59f5d21b9602b2c0ef1570c2d0372bc59fa8d7`
+- **aarch64** · [Gitee APK](https://gitee.com/thinova/thinups/raw/main/apps/istoreos/1.3.2/luci-app-thinups-1.3.2-r1-aarch64.apk) · [GitHub APK](https://raw.githubusercontent.com/Thinova/thinups/main/apps/istoreos/1.3.2/luci-app-thinups-1.3.2-r1-aarch64.apk) · 2.34 MiB
+  - SHA-256 `8b168b4e9488cd02a25a493af892c1b7ea3b1e96ed24f7b2184486e7a983b5c3`
+
+For a first install or an upgrade from 1.2.0 or earlier, verify the SHA-256 above and select the APK under **iStore → Manual installation**. These local packages have no iStore signature. On 1.3.x, use **Services → ThinUPS → Application update**. Updating the app briefly restarts monitoring and preserves the shutdown policy and UPS firmware.
+
+- **Monitoring and protection** show battery charge, power and trends. Automatic router shutdown is off by default. Set a threshold and countdown to enable it. AC recovery, charge recovery or a lost connection cancels the countdown. Protection continues after the browser closes.
+- **Direct USB** on a dual-HID T36 supports battery settings, online firmware updates and local APP HEX recovery. NUT mode supports monitoring and shutdown protection only. Power the router independently and keep the UPS adapter and USB connected during flashing. Output may briefly stop.
+- **Update progress** continues when LuCI polling is paused. The app reads the device version again after flashing. Local HEX uploads now use the file upload endpoint to avoid the RPC size limit.
+
 ## ThinUPS for fnOS 1.0.51
 
 **Download ThinUPS.fpk** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/fnos/1.0.51/ThinUPS.fpk) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/fnos/1.0.51/ThinUPS.fpk)
