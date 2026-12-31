@@ -14,9 +14,13 @@ Devices on 1.0.29 can upgrade directly. Update Monitor first, then check for upd
 
 HEX SHA-256 `c1cf27d16be3196533e7f35f70c775293953f4da924a6efc96d3cce6ab0f74a8`
 
-## Windows Monitor 2.0.10
+## Windows Monitor 2.0.11
 
-Windows 10 and 11 x64 · [Gitee ZIP](https://gitee.com/thinova/thinups/raw/main/apps/windows/2.0.10/ThinUPS_Monitor-windows-x64.zip) · [GitHub ZIP](https://raw.githubusercontent.com/Thinova/thinups/main/apps/windows/2.0.10/ThinUPS_Monitor-windows-x64.zip)
+Windows 10 and 11 x64 · [Gitee ZIP](https://gitee.com/thinova/thinups/raw/main/apps/windows/2.0.11/ThinUPS_Monitor-windows-x64.zip) · [GitHub ZIP](https://raw.githubusercontent.com/Thinova/thinups/main/apps/windows/2.0.11/ThinUPS_Monitor-windows-x64.zip)
+
+After switching to the bootloader, Monitor checks device identity and waits for stable version reports for at least five seconds before writing in 32-byte packets. If a packet times out, keep external power and USB connected. Confirm the device and restart the flash from the beginning or use online recovery. Do not force a return to the APP.
+
+One T36 HW 1.0 test with Bootloader 1.2.8 passed local recovery to 1.0.29 followed by an online upgrade to 1.0.30. Both stages passed readback, reboot and telemetry checks.
 
 **If you enabled power protection in an older version, uninstall the service from its power protection page before upgrading.** Replacing the app leaves the installed `ThinUPSMonitor` service running. Windows power settings now determine the low-battery action. Monitor still displays battery alerts.
 
@@ -24,7 +28,7 @@ The battery editor matches macOS and adds live validation, undo and a summary be
 
 Extract the ZIP to a dedicated writable folder and run `ThinUPS_Monitor.exe`. The update manifest is signed with Ed25519. The executable has no Authenticode signature.
 
-SHA-256 `3e05b0f1a276b0f5000cf00455f01c34457f7ee3987863e97bf291117be320be`
+SHA-256 `35b5f8e1d8790502a13030ceab946837e9fa09ecf0b61eaebb5ddf63b21c0bb9`
 
 ## macOS Monitor 2.0.19
 

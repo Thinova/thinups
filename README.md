@@ -28,13 +28,19 @@ HEX 文件 SHA-256 为 `c1cf27d16be3196533e7f35f70c775293953f4da924a6efc96d3cce6
 
 ZIP 文件 SHA-256 为 `64dcc338aa97c421df80de19e791b4c87bc6ecfd4f04d232f7647f15134b0b68`。
 
-## Windows 原生 Monitor 2.0.10
+## Windows 原生 Monitor 2.0.11
 
-**下载 Windows 10 / 11 x64 版**（ZIP，约 572 KiB） · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/windows/2.0.10/ThinUPS_Monitor-windows-x64.zip) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/windows/2.0.10/ThinUPS_Monitor-windows-x64.zip)
+**下载 Windows 10 / 11 x64 版**（ZIP，约 574 KiB） · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/windows/2.0.11/ThinUPS_Monitor-windows-x64.zip) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/windows/2.0.11/ThinUPS_Monitor-windows-x64.zip)
 
 首次使用时，将 ZIP 完整解压到独立、可写的文件夹，运行 `ThinUPS_Monitor.exe`。已有用户可在「更新与关于」中检查更新。
 
-### 2.0.10 升级说明
+### 2.0.11 固件升级
+
+- 从 APP 切换到 Bootloader 后，先核对设备身份并等待版本报告稳定至少 5 秒，再以 32 字节分包写入。
+- 如果应答超时，程序会停止发送并记录出错包和地址。请保持外部供电和 USB 连接，勿直接返回 APP。确认设备后选择「从头重试烧录」或「在线恢复 APP」。
+- T36 硬件 1.0、Bootloader 1.2.8 已完成一轮本地恢复 1.0.29 和在线升级 1.0.30，均通过读回校验、重启及遥测检查。
+
+### 从旧版迁移
 
 **已启用旧版断电保护的用户，请先在旧版「断电保护」页面点击「卸载服务」，再更新客户端。** 替换客户端不会卸载已安装的 `ThinUPSMonitor` 服务。未启用过该服务可直接更新。
 
@@ -54,10 +60,10 @@ ZIP 文件 SHA-256 为 `64dcc338aa97c421df80de19e791b4c87bc6ecfd4f04d232f7647f15
 手动下载可核对 ZIP 的 SHA-256 校验值（两个镜像相同）：
 
 ```text
-3e05b0f1a276b0f5000cf00455f01c34457f7ee3987863e97bf291117be320be
+35b5f8e1d8790502a13030ceab946837e9fa09ecf0b61eaebb5ddf63b21c0bb9
 ```
 
-Windows 程序尚未进行 Authenticode 签名。T36 实机遥测读取已验证。USB IAP 曾在写入命令时超时，固件升级和电池参数写入尚未通过实机验收。
+Windows 程序尚未进行 Authenticode 签名。T36 实机遥测读取已验证。电池参数写入尚未通过实机验收。
 
 ## 飞牛 fnOS 应用 1.0.51
 
