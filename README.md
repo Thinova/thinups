@@ -65,20 +65,20 @@ ZIP 文件 SHA-256 为 `64dcc338aa97c421df80de19e791b4c87bc6ecfd4f04d232f7647f15
 
 Windows 程序尚未进行 Authenticode 签名。T36 实机遥测读取已验证。电池参数写入尚未通过实机验收。
 
-## iStoreOS 1.3.2-r1
+## iStoreOS 1.3.3-r1
 
 适用于使用 APK 软件包的 iStoreOS 25.12。按路由器的 CPU 架构选择安装包。x86_64 已在 iStoreOS 25.12.6 实机验证，aarch64 已通过容器升级测试。
 
-- **x86_64** · [Gitee APK](https://gitee.com/thinova/thinups/raw/main/apps/istoreos/1.3.2/luci-app-thinups-1.3.2-r1-x86_64.apk) · [GitHub APK](https://raw.githubusercontent.com/Thinova/thinups/main/apps/istoreos/1.3.2/luci-app-thinups-1.3.2-r1-x86_64.apk) · 2.56 MiB
-  - SHA-256 `bea06cfa41df7055e6d6da20da59f5d21b9602b2c0ef1570c2d0372bc59fa8d7`
-- **aarch64** · [Gitee APK](https://gitee.com/thinova/thinups/raw/main/apps/istoreos/1.3.2/luci-app-thinups-1.3.2-r1-aarch64.apk) · [GitHub APK](https://raw.githubusercontent.com/Thinova/thinups/main/apps/istoreos/1.3.2/luci-app-thinups-1.3.2-r1-aarch64.apk) · 2.34 MiB
-  - SHA-256 `8b168b4e9488cd02a25a493af892c1b7ea3b1e96ed24f7b2184486e7a983b5c3`
+- **x86_64** · [Gitee APK](https://gitee.com/thinova/thinups/raw/main/apps/istoreos/1.3.3/luci-app-thinups-1.3.3-r1-x86_64.apk) · [GitHub APK](https://raw.githubusercontent.com/Thinova/thinups/main/apps/istoreos/1.3.3/luci-app-thinups-1.3.3-r1-x86_64.apk) · 2.56 MiB
+  - SHA-256 `1cbb3a07ae5ab25e24211cdc5a213c5fa581b29770a1a85564c5afc7f045242c`
+- **aarch64** · [Gitee APK](https://gitee.com/thinova/thinups/raw/main/apps/istoreos/1.3.3/luci-app-thinups-1.3.3-r1-aarch64.apk) · [GitHub APK](https://raw.githubusercontent.com/Thinova/thinups/main/apps/istoreos/1.3.3/luci-app-thinups-1.3.3-r1-aarch64.apk) · 2.34 MiB
+  - SHA-256 `12a560bc99c1eb38fd3b7c9e709878c4416f1465867d9ba274040fcf792992d2`
 
 首次安装或从 1.2.0 及更早版本升级，请核对 SHA-256，在「iStore → 手动安装」选择 APK。安装包未由 iStore 签名。已有 1.3.x 用户可在「服务 → ThinUPS → 应用升级」中检查更新。更新应用会短暂重启监控服务，保留低电保护设置和 UPS 固件。
 
 - **实时监控和低电保护** 可查看电量、输入输出功率和趋势。自动关机默认关闭，启用后可设置电量阈值和倒计时。倒计时期间来电、电量回升或通信中断会取消关机。关闭网页后保护仍有效。
 - **参数和固件** T36 双 HID 直连支持电池参数读写、在线升级和本地 APP HEX 恢复。NUT 模式仅支持监控和低电保护。烧录前请确保路由器独立供电，保持 UPS 适配器和 USB 连接，输出可能短暂中断。
-- **进度显示** 修复本地 HEX 上传超出 RPC 大小限制的问题。即使 LuCI 暂停常规刷新，页面也会继续查询任务进度，固件升级结束后自动读取设备版本。
+- **自动刷新** 打开 ThinUPS 页面后，设备读数每 3 秒更新一次，低电保护状态每秒更新一次。升级进度独立刷新。其他 LuCI 页面仍保留刷新开关。
 
 ## 飞牛 fnOS 应用 1.0.51
 
