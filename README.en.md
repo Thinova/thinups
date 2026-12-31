@@ -40,15 +40,17 @@ Extract the ZIP to a writable location such as `~/Applications`. Existing users 
 
 ZIP SHA-256 `64dcc338aa97c421df80de19e791b4c87bc6ecfd4f04d232f7647f15134b0b68`
 
-## ThinUPS for Synology DSM 7 · 1.3.8-1
+## ThinUPS for Synology DSM 7 · 1.3.9-1
 
-**Download ThinUPS-1.3.8-1.spk** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/synology/1.3.8/ThinUPS-1.3.8-1.spk) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/synology/1.3.8/ThinUPS-1.3.8-1.spk) · noarch, 120 KiB
+**Download ThinUPS-1.3.9-1.spk** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/synology/1.3.9/ThinUPS-1.3.9-1.spk) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/synology/1.3.9/ThinUPS-1.3.9-1.spk) · noarch, 120 KiB
 
-SHA-256 `c00a7dbaed732877c122d63e667a988998a4273a0d3c6ec78cd65cc7ff18245d`
+The package and firmware update buttons now share the light orange background of the update badge.
+
+SHA-256 `a6d9d0abbf8bf10f2b8394e5d0952e7ed990b3eda363d50099d76650402560be`
 
 Requires DSM 7.0-41330 or later and Synology Python 3.9. Verify the checksum and use **Package Center → Manual Install**. This third-party SPK has no Synology signature. Stop any legacy MiniUPS service using port 8787 before installation.
 
-- **First installation or upgrade from public version 1.3.7-1 or earlier** Use Package Center to install 1.3.8-1 manually once. Keep the existing ThinUPS package and v3 USB authorization task in place.
+- **First installation or upgrade from public version 1.3.7-1 or earlier** Use Package Center to install 1.3.9-1 manually once. Keep the existing ThinUPS package and v3 USB authorization task in place.
 - **Starting with 1.3.8-1** When a newer release is available, open ThinUPS on the DSM desktop as an administrator. Choose **更新与关于 → 在线升级**, review the version and third-party package warning, then confirm. Monitoring pauses briefly. UPS firmware stays unchanged. If DSM closes the window, reopen ThinUPS from the main menu to verify the version. Manual installation remains available via **下载并校验 SPK**.
 - Enable DSM USB UPS support for native power protection. The app reads the T36 vendor HID interface directly when permitted and falls back to local NUT for monitoring. One-click firmware updates require v3 USB authorization. For first-time setup, unpack the verified SPK and its package.tgz, and review usb-auto.sh and usb_access.py. In DSM Task Scheduler, create a user-defined task named ThinUPS-T36-USB using the full contents of usb-auto.sh. Schedule it every minute as root.
 - Online firmware updates and local recovery now share a progress panel. The T36 upgrade from 1.0.28 to 1.0.30 was tested on DSM. Keep the adapter and USB cable connected and power the NAS independently. Output may briefly stop during firmware updates.
