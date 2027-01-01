@@ -91,17 +91,17 @@ sudo bash install.sh
 
 在应用菜单中打开「ThinUPS 电源监控」。重新登录桌面后托盘自动启动。首次安装默认关闭低电关机，预设阈值为 15%。仅在树莓派由这台 UPS 供电时启用。
 
-## 群晖 DSM 7 套件 1.3.9-1
+## 群晖 DSM 7 套件 1.3.10-1
 
-**下载 ThinUPS-1.3.9-1.spk** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/synology/1.3.9/ThinUPS-1.3.9-1.spk) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/synology/1.3.9/ThinUPS-1.3.9-1.spk) · noarch，120 KiB
+**下载 ThinUPS-1.3.10-1.spk** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/synology/1.3.10/ThinUPS-1.3.10-1.spk) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/synology/1.3.10/ThinUPS-1.3.10-1.spk) · noarch，120 KiB
 
-套件和固件的「在线升级」按钮现已统一为浅橙底色，与「有更新」提示一致。
+修复 USB 直读时切换到电池供电后仍显示“已充满”的问题。即使电量仍为 100%，页面也会显示“电池供电 · 放电中”。低电量、过载等告警照常显示。
 
-SHA-256 `a6d9d0abbf8bf10f2b8394e5d0952e7ed990b3eda363d50099d76650402560be`
+SHA-256 `5ac843d226220c5760e7b982d86736fac16416e91d5844e82ccc29dafcb91cdc`
 
 适用于 DSM 7.0-41330 及以上版本，依赖群晖官方 Python 3.9。首次安装请核对文件摘要，在「套件中心 → 手动安装」选择 SPK。此包未经群晖签名，安装前请确认来源。使用旧版 MiniUPS 的用户请先停止旧套件，避免占用 8787 端口。
 
-- **首次安装或从公开版 1.3.7-1 及更早版本升级** 请在套件中心手动安装一次 1.3.9-1。升级同名 ThinUPS 时无需卸载，已有 v3 USB 授权任务无需修改。
+- **首次安装或从公开版 1.3.7-1 及更早版本升级** 请在套件中心手动安装一次 1.3.10-1。升级同名 ThinUPS 时无需卸载，已有 v3 USB 授权任务无需修改。
 - **从 1.3.8-1 开始** 有新版时，用管理员账号从 DSM 桌面打开 ThinUPS，在「更新与关于」点击「在线升级」。核对目标版本和第三方套件提示后确认。更新会短暂中断监控，UPS 固件保持不变。若窗口自动关闭，请从主菜单重新打开核对版本。也可选择「下载并校验 SPK」后手动安装。
 - **监控与授权** 开启 DSM 的 USB UPS 支持。优先使用 T36 双 HID 直读，无权限时回退到本机 NUT。固件一键升级需要 v3 自动授权。已有 v3 任务无需更改。首次配置请解开已校验的 SPK 和其中的 package.tgz，审核 usb-auto.sh 与 usb_access.py。由管理员在 DSM「控制面板 → 任务计划」建立名为 ThinUPS-T36-USB 的用户定义脚本任务，按分钟以 root 运行 usb-auto.sh 的完整内容。低电保护由 DSM 原生 UPS 功能管理。
 - **固件升级** 新版并排显示在线升级和本地恢复，进度和结果集中显示。已实测 T36 从 1.0.28 在线升级到 1.0.30。烧录前请保持 UPS 外接供电、NAS 独立供电，确保负载允许短时断电。升级期间请勿拔线或停止套件。
