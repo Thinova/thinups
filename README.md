@@ -4,17 +4,17 @@
 
 公开下载目录只保留各平台最新稳定版。更新前请重新检查版本，避免使用缓存的旧下载链接。
 
-## T36 固件 1.0.30
+## T36 固件 1.0.31
 
-**下载 APP HEX** · [Gitee](https://gitee.com/thinova/thinups/raw/main/firmware/ThinUPS_T36_APP_1.0.30.hex) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/firmware/ThinUPS_T36_APP_1.0.30.hex)
+**下载 APP HEX** · [Gitee](https://gitee.com/thinova/thinups/raw/main/firmware/ThinUPS_T36_APP_1.0.31.hex) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/firmware/ThinUPS_T36_APP_1.0.31.hex)
 
 适用于 T36 硬件 1.0。此文件只更新 APP，保留设备上的 Bootloader。
 
-- 充电时，待机页的橘猫会坐着眯眼微笑、摇尾巴，随后舔爪、打盹。移除了小鱼和抱鱼动作。
-- 充满后橘猫会挥爪。电池供电时，跑步速度仍随输出功率变化。
-- 使用 1.0.29 的设备可直接升级。建议先更新 Monitor，再打开「固件升级」检查更新并确认。升级期间请保持外部供电和 USB 连接，所接设备应独立供电。双主机使用时，请只从一端发起升级。
+- USB 5 V 输出 10 W 时，旧版预计可用 105 分钟，实际续航为 96 分钟。新版据此校准了 12 V 转 5 V 的降压损耗，其他负载按 USB 输出功率折算。
+- 双路同时输出时只补偿 USB 部分。单独使用 DC 12 V 时的续航估算和各路输出功率显示保持不变。
+- 使用 1.0.30 的设备可直接升级。建议先更新 Monitor，再打开「固件升级」检查更新并确认。升级期间请保持外部供电和 USB 连接，所接设备应独立供电。双主机使用时，请只从一端发起升级。
 
-HEX 文件 SHA-256 为 `c1cf27d16be3196533e7f35f70c775293953f4da924a6efc96d3cce6ab0f74a8`。
+HEX 文件 SHA-256 为 `72c70ba13d5bf43b19f4e95ee92542825c78fc049e81887fffd188fc86041649`。
 
 ## macOS 原生 Monitor 2.0.19
 

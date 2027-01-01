@@ -4,15 +4,17 @@ This repository distributes ThinUPS firmware and applications. The Gitee and Git
 
 The download folders contain only the latest stable release for each platform. Check for updates again before downloading to refresh any cached links.
 
-## T36 firmware 1.0.30
+## T36 firmware 1.0.31
 
-**Download the APP HEX for T36 hardware 1.0** · [Gitee](https://gitee.com/thinova/thinups/raw/main/firmware/ThinUPS_T36_APP_1.0.30.hex) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/firmware/ThinUPS_T36_APP_1.0.30.hex)
+**Download the APP HEX for T36 hardware 1.0** · [Gitee](https://gitee.com/thinova/thinups/raw/main/firmware/ThinUPS_T36_APP_1.0.31.hex) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/firmware/ThinUPS_T36_APP_1.0.31.hex)
 
-While charging, the tabby now sits, smiles and swishes its tail, then grooms a paw and naps. The fish and the holding gesture are gone. The cat still waves at full charge and runs faster as output power increases on battery.
+The remaining runtime estimate now accounts for the loss when converting 12 V to 5 V for USB. In a 10 W USB discharge test, the previous estimate was 105 minutes and the measured runtime was 96 minutes. The new estimate uses that measurement and scales the correction with USB output power.
 
-Devices on 1.0.29 can upgrade directly. Update Monitor first, then check for updates on the firmware page. Keep external power and USB connected and power attached equipment independently. Start the update from one host only. Both USB connections will briefly drop. The Bootloader stays in place.
+With both outputs active, only the USB load receives the correction. DC-only estimates and displayed output power are unchanged.
 
-HEX SHA-256 `c1cf27d16be3196533e7f35f70c775293953f4da924a6efc96d3cce6ab0f74a8`
+Devices on 1.0.30 can upgrade directly. Update Monitor first, then check for updates on the firmware page. Keep external power and USB connected and power attached equipment independently. Start the update from one host only. Both USB connections will briefly drop. The Bootloader stays in place.
+
+HEX SHA-256 `72c70ba13d5bf43b19f4e95ee92542825c78fc049e81887fffd188fc86041649`
 
 ## Windows Monitor 2.0.11
 
