@@ -1,6 +1,6 @@
 # ThinUPS
 
-本仓库提供 T36 固件、Monitor 客户端、群晖 DSM 套件、飞牛应用和 iStoreOS 插件。Gitee 与 GitHub 使用相同的 [稳定通道清单](updates/stable.json)。客户端会验证清单的 Ed25519 签名以及下载文件的大小和 SHA-256。
+本仓库提供 T36 固件、macOS、Windows 和树莓派 Monitor 客户端、群晖 DSM 套件、飞牛应用和 iStoreOS 插件。Gitee 与 GitHub 使用相同的 [稳定通道清单](updates/stable.json)。客户端会验证清单的 Ed25519 签名以及下载文件的大小和 SHA-256。
 
 公开下载目录只保留各平台最新稳定版。更新前请重新检查版本，避免使用缓存的旧下载链接。
 
@@ -64,6 +64,30 @@ ZIP 文件 SHA-256 为 `64dcc338aa97c421df80de19e791b4c87bc6ecfd4f04d232f7647f15
 ```
 
 Windows 程序尚未进行 Authenticode 签名。T36 实机遥测读取已验证。电池参数写入尚未通过实机验收。
+
+## 树莓派 Monitor 1.4.1
+
+**下载 ThinUPS-Pi-1.4.1.tar.gz** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/raspberrypi/1.4.1/ThinUPS-Pi-1.4.1.tar.gz) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/raspberrypi/1.4.1/ThinUPS-Pi-1.4.1.tar.gz) · noarch，48 KiB
+
+适用于 Raspberry Pi OS 桌面版。通过 USB 连接 T36，在原生 GTK 窗口和托盘查看电量、功率及续航。支持电池参数读写、低电关机、在线固件升级和本地 HEX 恢复，无需浏览器。
+
+**已安装 1.4.0** 的用户可在「更新与关于」点击「下载并升级」，按系统提示完成管理员认证。应用会自动重开，保留低电关机设置，设备固件不变。
+
+**首次安装或从更早版本升级** 时，请用日常桌面账号在下载目录核对 SHA-256。
+
+```sh
+sha256sum ThinUPS-Pi-1.4.1.tar.gz
+```
+
+确认结果为 `da11d4b309a18777852070e10ff92f0a83a40ad3c83ded2756f1fc3948901daa` 后执行安装。
+
+```sh
+tar -xzf ThinUPS-Pi-1.4.1.tar.gz
+cd ThinUPS-Pi-1.4.1
+sudo bash install.sh
+```
+
+在应用菜单中打开「ThinUPS 电源监控」。重新登录桌面后托盘自动启动。首次安装默认关闭低电关机，仅在树莓派由这台 UPS 供电时启用。倒计时期间恢复市电会自动取消关机。
 
 ## 群晖 DSM 7 套件 1.3.9-1
 

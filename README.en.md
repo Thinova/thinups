@@ -42,6 +42,30 @@ Extract the ZIP to a writable location such as `~/Applications`. Existing users 
 
 ZIP SHA-256 `64dcc338aa97c421df80de19e791b4c87bc6ecfd4f04d232f7647f15134b0b68`
 
+## ThinUPS Monitor for Raspberry Pi OS 1.4.1
+
+**Download ThinUPS-Pi-1.4.1.tar.gz** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/raspberrypi/1.4.1/ThinUPS-Pi-1.4.1.tar.gz) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/raspberrypi/1.4.1/ThinUPS-Pi-1.4.1.tar.gz) · noarch, 48 KiB
+
+Connect a T36 over USB to monitor battery level, power and runtime in the native GTK app and system tray on Raspberry Pi OS Desktop. You can edit battery settings, configure low-battery shutdown, update firmware online or restore a local HEX file.
+
+**Upgrading from 1.4.0** — Open Updates & About (更新与关于), select Download and Upgrade (下载并升级) and authenticate when prompted. Monitor reopens with your shutdown settings intact. The UPS firmware stays unchanged.
+
+**First install or upgrade from an earlier version** — Sign in as your regular desktop user and check the SHA-256 hash in your download directory.
+
+```sh
+sha256sum ThinUPS-Pi-1.4.1.tar.gz
+```
+
+If the result matches `da11d4b309a18777852070e10ff92f0a83a40ad3c83ded2756f1fc3948901daa`, install the package.
+
+```sh
+tar -xzf ThinUPS-Pi-1.4.1.tar.gz
+cd ThinUPS-Pi-1.4.1
+sudo bash install.sh
+```
+
+Launch ThinUPS Monitor from the application menu. Sign out and back in to start the tray icon. Low-battery shutdown is off by default on a new installation. Enable it only if this UPS powers the Pi. Restoring mains power during the countdown cancels shutdown.
+
 ## ThinUPS for Synology DSM 7 · 1.3.9-1
 
 **Download ThinUPS-1.3.9-1.spk** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/synology/1.3.9/ThinUPS-1.3.9-1.spk) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/synology/1.3.9/ThinUPS-1.3.9-1.spk) · noarch, 120 KiB
