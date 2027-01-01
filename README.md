@@ -4,17 +4,18 @@
 
 公开下载目录只保留各平台最新稳定版。更新前请重新检查版本，避免使用缓存的旧下载链接。
 
-## T36 固件 1.0.31
+## T36 固件 1.0.32
 
-**下载 APP HEX** · [Gitee](https://gitee.com/thinova/thinups/raw/main/firmware/ThinUPS_T36_APP_1.0.31.hex) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/firmware/ThinUPS_T36_APP_1.0.31.hex)
+**下载 APP HEX** · [Gitee](https://gitee.com/thinova/thinups/raw/main/firmware/ThinUPS_T36_APP_1.0.32.hex) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/firmware/ThinUPS_T36_APP_1.0.32.hex)
 
 适用于 T36 硬件 1.0。此文件只更新 APP，保留设备上的 Bootloader。
 
-- USB 5 V 输出 10 W 时，旧版预计可用 105 分钟，实际续航为 96 分钟。新版据此校准了 12 V 转 5 V 的降压损耗，其他负载按 USB 输出功率折算。
-- 双路同时输出时只补偿 USB 部分。单独使用 DC 12 V 时的续航估算和各路输出功率显示保持不变。
-- 使用 1.0.30 的设备可直接升级。建议先更新 Monitor，再打开「固件升级」检查更新并确认。升级期间请保持外部供电和 USB 连接，所接设备应独立供电。双主机使用时，请只从一端发起升级。
+- 电池默认值调整为单节电池容量 2600 mAh、两节串联内阻 48 mΩ、单节标称电压 3.65 V（两节共 7.30 V）。
+- 未设置电池参数或配置校验失败时，固件使用新默认值。升级会保留已保存的有效参数。如果旧配置缺少标称电压，固件保留容量和内阻，单节标称电压采用 3.65 V。
+- 如需调整现有设备的参数，请在 Monitor 中读取当前值，按电芯规格修改后再写入。
+- 使用 1.0.31 的设备可直接升级。建议先更新 Monitor，再打开「固件升级」检查更新并确认。升级期间请保持外部供电和 USB 连接，所接设备应独立供电。双主机使用时，请只从一端发起升级。
 
-HEX 文件 SHA-256 为 `72c70ba13d5bf43b19f4e95ee92542825c78fc049e81887fffd188fc86041649`。
+HEX 文件 SHA-256 为 `d1b55e49e7b597df8f8c577458973d5fb96e1a56a33ca3afab93a3c9aa248d6f`。
 
 ## macOS 原生 Monitor 2.0.19
 

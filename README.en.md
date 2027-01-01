@@ -4,17 +4,17 @@ This repository distributes ThinUPS firmware and applications. The Gitee and Git
 
 The download folders contain only the latest stable release for each platform. Check for updates again before downloading to refresh any cached links.
 
-## T36 firmware 1.0.31
+## T36 firmware 1.0.32
 
-**Download the APP HEX for T36 hardware 1.0** · [Gitee](https://gitee.com/thinova/thinups/raw/main/firmware/ThinUPS_T36_APP_1.0.31.hex) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/firmware/ThinUPS_T36_APP_1.0.31.hex)
+**Download the APP HEX for T36 hardware 1.0** · [Gitee](https://gitee.com/thinova/thinups/raw/main/firmware/ThinUPS_T36_APP_1.0.32.hex) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/firmware/ThinUPS_T36_APP_1.0.32.hex)
 
-The remaining runtime estimate now accounts for the loss when converting 12 V to 5 V for USB. In a 10 W USB discharge test, the previous estimate was 105 minutes and the measured runtime was 96 minutes. The new estimate uses that measurement and scales the correction with USB output power.
+The new defaults are 2600 mAh per cell, 48 mΩ combined internal resistance for the two cells in series, and 3.65 V nominal per cell (7.30 V for the pack).
 
-With both outputs active, only the USB load receives the correction. DC-only estimates and displayed output power are unchanged.
+The firmware uses these defaults when no valid settings are stored. Updating preserves valid settings. For older records without a nominal voltage, the firmware keeps the stored capacity and resistance and uses 3.65 V per cell. To change an existing configuration, read the current values in Monitor and save the settings for your cells.
 
-Devices on 1.0.30 can upgrade directly. Update Monitor first, then check for updates on the firmware page. Keep external power and USB connected and power attached equipment independently. Start the update from one host only. Both USB connections will briefly drop. The Bootloader stays in place.
+Devices on 1.0.31 can upgrade directly. Update Monitor first, then check for updates on the firmware page. Keep external power and USB connected and power attached equipment independently. Start the update from one host only. Both USB connections will briefly drop. The Bootloader stays in place.
 
-HEX SHA-256 `72c70ba13d5bf43b19f4e95ee92542825c78fc049e81887fffd188fc86041649`
+HEX SHA-256 `d1b55e49e7b597df8f8c577458973d5fb96e1a56a33ca3afab93a3c9aa248d6f`
 
 ## Windows Monitor 2.0.11
 
