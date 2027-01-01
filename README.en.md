@@ -98,13 +98,13 @@ For a first install or an upgrade from 1.2.0 or earlier, verify the SHA-256 abov
 - **Direct USB** on a dual-HID T36 supports battery settings, online firmware updates and local APP HEX recovery. NUT mode supports monitoring and shutdown protection only. Power the router independently and keep the UPS adapter and USB connected during flashing. Output may briefly stop.
 - **Automatic refresh** ThinUPS updates device readings every 3 seconds and checks shutdown protection every second. Update progress refreshes independently. Other LuCI pages keep their refresh toggle.
 
-## ThinUPS for fnOS 1.0.51
+## ThinUPS for fnOS 1.0.52
 
-**Download ThinUPS.fpk** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/fnos/1.0.51/ThinUPS.fpk) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/fnos/1.0.51/ThinUPS.fpk)
+**Download ThinUPS.fpk** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/fnos/1.0.52/ThinUPS.fpk) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/fnos/1.0.52/ThinUPS.fpk)
 
-The universal package requires fnOS 0.8.20 or later and is 86,223 bytes. Updating the app briefly interrupts monitoring and preserves application data and UPS firmware.
+The universal package requires fnOS 0.8.20 or later and is 86,365 bytes. Updating the app briefly interrupts monitoring and preserves application data and UPS firmware.
 
-**Version 1.0.51 fixes a USB interface conflict during firmware updates.** Both online updates and local HEX installs retry a busy bootloader interface up to 10 times before erasing flash. If flashing has not started, close other update tools and confirm again. We verified the online update from 1.0.29 to 1.0.30 on a T36 connected to fnOS.
+**Version 1.0.52 fixes an incorrect “Fully charged” label on battery power.** The dashboard now shows “Discharging” as soon as the UPS switches to battery power, even at 100%. Low battery and overload warnings remain visible.
 
 **If an older version reports error 10900**, download the FPK above, sign in as an administrator and use App Center’s manual installation option. Keep the existing app installed. Use the same option for a first installation or an upgrade from the original 1.0.33 or 1.0.34.
 
@@ -114,4 +114,4 @@ The universal package requires fnOS 0.8.20 or later and is 86,223 bytes. Updatin
 
 The dashboard shows input, battery, 5 V USB and 12 V DC readings and power trends. Firmware updates require separate confirmation. With a direct dual-HID connection, the T36 can enter the bootloader automatically. In NUT mode or if switching fails, follow the prompt to hold the device button until BOOT appears. Keep external power and USB connected and power the NAS independently.
 
-FPK SHA-256 `2c4e9a245a46a870dc5a08852b983711fac206200d6c83ffeffcd450bca938e0`
+FPK SHA-256 `35e1f4aabc60c809f46f1edb00715c5e3be1ae493b906d717e9e7863acfd3438`
