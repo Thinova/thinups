@@ -98,13 +98,15 @@ For a first install or an upgrade from 1.2.0 or earlier, verify the SHA-256 abov
 - **Direct USB** on a dual-HID T36 supports battery settings, online firmware updates and local APP HEX recovery. NUT mode supports monitoring and shutdown protection only. Power the router independently and keep the UPS adapter and USB connected during flashing. Output may briefly stop.
 - **Automatic refresh** ThinUPS updates device readings every 3 seconds and checks shutdown protection every second. Update progress refreshes independently. Other LuCI pages keep their refresh toggle.
 
-## ThinUPS for fnOS 1.0.52
+## ThinUPS for fnOS 1.0.53
 
-**Download ThinUPS.fpk** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/fnos/1.0.52/ThinUPS.fpk) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/fnos/1.0.52/ThinUPS.fpk)
+**Download ThinUPS.fpk** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/fnos/1.0.53/ThinUPS.fpk) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/fnos/1.0.53/ThinUPS.fpk)
 
-The universal package requires fnOS 0.8.20 or later and is 86,365 bytes. Updating the app briefly interrupts monitoring and preserves application data and UPS firmware.
+The universal package requires fnOS 0.8.20 or later and is 89,674 bytes. Updating the app briefly interrupts monitoring and preserves application data and UPS firmware.
 
-**Version 1.0.52 fixes an incorrect “Fully charged” label on battery power.** The dashboard now shows “Discharging” as soon as the UPS switches to battery power, even at 100%. Low battery and overload warnings remain visible.
+**New battery settings.** Open ThinUPS from the fnOS desktop as an administrator. With a dual-HID T36 connected, check for “USB 直读” (direct USB) and open “参数设置” (Settings). You can read and write the capacity and nominal voltage of one cell and the combined internal resistance of the two cells in series. The app asks for confirmation, then reads the settings back to verify the write.
+
+For two 2600 mAh cells rated at 25 mΩ each, enter 2600 mAh and 50 mΩ. Select the nominal voltage from the cell specifications. Writing is unavailable in NUT mode or through direct access on port 8787.
 
 **If an older version reports error 10900**, download the FPK above, sign in as an administrator and use App Center’s manual installation option. Keep the existing app installed. Use the same option for a first installation or an upgrade from the original 1.0.33 or 1.0.34.
 
@@ -114,4 +116,4 @@ The universal package requires fnOS 0.8.20 or later and is 86,365 bytes. Updatin
 
 The dashboard shows input, battery, 5 V USB and 12 V DC readings and power trends. Firmware updates require separate confirmation. With a direct dual-HID connection, the T36 can enter the bootloader automatically. In NUT mode or if switching fails, follow the prompt to hold the device button until BOOT appears. Keep external power and USB connected and power the NAS independently.
 
-FPK SHA-256 `35e1f4aabc60c809f46f1edb00715c5e3be1ae493b906d717e9e7863acfd3438`
+FPK SHA-256 `234a748315152c1eec7eeeeca4ab9c45f47ac619412a5ea286745ecd70ac5a08`

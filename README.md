@@ -121,13 +121,15 @@ SHA-256 `5ac843d226220c5760e7b982d86736fac16416e91d5844e82ccc29dafcb91cdc`
 - **参数和固件** T36 双 HID 直连支持电池参数读写、在线升级和本地 APP HEX 恢复。NUT 模式仅支持监控和低电保护。烧录前请确保路由器独立供电，保持 UPS 适配器和 USB 连接，输出可能短暂中断。
 - **自动刷新** 打开 ThinUPS 页面后，设备读数每 3 秒更新一次，低电保护状态每秒更新一次。升级进度独立刷新。其他 LuCI 页面仍保留刷新开关。
 
-## 飞牛 fnOS 应用 1.0.52
+## 飞牛 fnOS 应用 1.0.53
 
-**下载 ThinUPS.fpk** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/fnos/1.0.52/ThinUPS.fpk) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/fnos/1.0.52/ThinUPS.fpk)
+**下载 ThinUPS.fpk** · [Gitee](https://gitee.com/thinova/thinups/raw/main/apps/fnos/1.0.53/ThinUPS.fpk) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/apps/fnos/1.0.53/ThinUPS.fpk)
 
-适用于 fnOS 0.8.20 及以上，通用包大小为 86,365 字节。更新飞牛应用会短暂中断监控，保留应用数据和 UPS 固件。
+适用于 fnOS 0.8.20 及以上，通用包大小为 89,674 字节。更新飞牛应用会短暂中断监控，保留应用数据和 UPS 固件。
 
-**1.0.52 修复了电池供电时误报“已充满”的问题。** 切换到电池供电时，即使剩余电量仍为 100%，也会显示“放电中”。只有接通市电、充电结束且电量为 100% 时才显示“已充满”。低电量和过载等告警照常显示。
+**新增电池参数设置。** 以管理员身份从飞牛桌面打开 ThinUPS，确认设备显示「USB 直读」，进入「参数设置」。可读取和写入单节电池容量、两节电池串联内阻和单节电池标称电压。写入前会提示确认，写入后自动读回校验。
+
+两节电池串联时，容量按单节填写，内阻相加。每节 2600 mAh、25 mΩ 时，填写 2600 mAh 和 50 mΩ。标称电压按电芯规格选择。此功能需要双 HID 的 T36，NUT 模式和直接访问 8787 端口均不支持写入。
 
 **旧版升级报错 10900 时**，请下载上方 FPK，以管理员身份打开「应用中心 → 手动安装」，选择文件并核对提示，无需先卸载。首次安装和原版 1.0.33、1.0.34 也请使用此方式。
 
@@ -137,4 +139,4 @@ SHA-256 `5ac843d226220c5760e7b982d86736fac16416e91d5844e82ccc29dafcb91cdc`
 
 实时监控可查看输入、电池、USB 5 V、DC 12 V 的读数和功率趋势。设备固件需在「固件升级」中单独确认。T36 显示「USB 直读」时可自动进入 Bootloader。显示「NUT」或自动切换失败时，请按提示长按按键至屏幕显示 BOOT。烧录期间保持外部供电和 USB 连接，NAS 请独立供电。
 
-FPK SHA-256 为 `35e1f4aabc60c809f46f1edb00715c5e3be1ae493b906d717e9e7863acfd3438`。
+FPK SHA-256 为 `234a748315152c1eec7eeeeca4ab9c45f47ac619412a5ea286745ecd70ac5a08`。
