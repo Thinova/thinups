@@ -4,17 +4,17 @@ This repository distributes ThinUPS firmware and applications. The Gitee and Git
 
 The download folders contain only the latest stable release for each platform. Check for updates again before downloading to refresh any cached links.
 
-## T36 firmware 1.0.32
+## T36 firmware 1.0.33
 
-**Download the APP HEX for T36 hardware 1.0** · [Gitee](https://gitee.com/thinova/thinups/raw/main/firmware/ThinUPS_T36_APP_1.0.32.hex) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/firmware/ThinUPS_T36_APP_1.0.32.hex)
+**Download the APP HEX for T36 hardware 1.0** · [Gitee](https://gitee.com/thinova/thinups/raw/main/firmware/ThinUPS_T36_APP_1.0.33.hex) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/firmware/ThinUPS_T36_APP_1.0.33.hex)
 
-The new defaults are 2600 mAh per cell, 48 mΩ combined internal resistance for the two cells in series, and 3.65 V nominal per cell (7.30 V for the pack).
+This update replaces only the APP. It preserves the bootloader and valid battery settings.
 
-The firmware uses these defaults when no valid settings are stored. Updating preserves valid settings. For older records without a nominal voltage, the firmware keeps the stored capacity and resistance and uses 3.65 V per cell. To change an existing configuration, read the current values in Monitor and save the settings for your cells.
+ThinUPS_Flash 1.0.8 can now start a 30-second USB fan test from the Production Test page. Check the board temperature, MCU temperature and change in board temperature, and confirm fan rotation and airflow in person. You can end the test early. Automatic temperature control resumes when the test ends and may keep the fan running if cooling is needed.
 
-Devices on 1.0.31 can upgrade directly. Update Monitor first, then check for updates on the firmware page. Keep external power and USB connected and power attached equipment independently. Start the update from one host only. Both USB connections will briefly drop. The Bootloader stays in place.
+Devices on 1.0.32 can upgrade directly. Update Monitor first, then check for updates on the firmware page. Keep external power and USB connected and power attached equipment independently. Start the update from one host only. Both USB connections will briefly drop.
 
-HEX SHA-256 `d1b55e49e7b597df8f8c577458973d5fb96e1a56a33ca3afab93a3c9aa248d6f`
+HEX SHA-256 `b098c16a65fdcd0152475f137295914f777ef5cd039cd701bf04053a93e0b789`
 
 ## Windows Monitor 2.0.11
 

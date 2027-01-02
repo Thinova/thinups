@@ -4,18 +4,17 @@
 
 公开下载目录只保留各平台最新稳定版。更新前请重新检查版本，避免使用缓存的旧下载链接。
 
-## T36 固件 1.0.32
+## T36 固件 1.0.33
 
-**下载 APP HEX** · [Gitee](https://gitee.com/thinova/thinups/raw/main/firmware/ThinUPS_T36_APP_1.0.32.hex) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/firmware/ThinUPS_T36_APP_1.0.32.hex)
+**下载 APP HEX** · [Gitee](https://gitee.com/thinova/thinups/raw/main/firmware/ThinUPS_T36_APP_1.0.33.hex) · [GitHub](https://raw.githubusercontent.com/Thinova/thinups/main/firmware/ThinUPS_T36_APP_1.0.33.hex)
 
-适用于 T36 硬件 1.0。此文件只更新 APP，保留设备上的 Bootloader。
+适用于 T36 硬件 1.0。此次只更新 APP，保留 Bootloader 和已保存的有效电池参数。
 
-- 电池默认值调整为单节电池容量 2600 mAh、两节串联内阻 48 mΩ、单节标称电压 3.65 V（两节共 7.30 V）。
-- 未设置电池参数或配置校验失败时，固件使用新默认值。升级会保留已保存的有效参数。如果旧配置缺少标称电压，固件保留容量和内阻，单节标称电压采用 3.65 V。
-- 如需调整现有设备的参数，请在 Monitor 中读取当前值，按电芯规格修改后再写入。
-- 使用 1.0.31 的设备可直接升级。建议先更新 Monitor，再打开「固件升级」检查更新并确认。升级期间请保持外部供电和 USB 连接，所接设备应独立供电。双主机使用时，请只从一端发起升级。
+新增 USB 风扇测试。使用 ThinUPS_Flash 1.0.8 时，在「生产测试」页可启动 30 秒测试，查看板温、MCU 温度及板温变化。请现场确认风扇转动和出风。测试可以提前结束，计时结束后恢复自动温控。若仍需散热，风扇会继续运行。
 
-HEX 文件 SHA-256 为 `d1b55e49e7b597df8f8c577458973d5fb96e1a56a33ca3afab93a3c9aa248d6f`。
+使用 1.0.32 的设备可直接升级。建议先更新 Monitor，再打开「固件升级」检查更新并确认。升级期间请保持外部供电和 USB 连接，所接设备应独立供电。双主机使用时，请只从一端发起升级。
+
+HEX 文件 SHA-256 为 `b098c16a65fdcd0152475f137295914f777ef5cd039cd701bf04053a93e0b789`。
 
 ## macOS 原生 Monitor 2.0.19
 
